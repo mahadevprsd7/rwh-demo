@@ -1,0 +1,53 @@
+* {
+    margin: 5px;
+    padding: 2px;
+    box-sizing: border-box;
+}
+body {
+    background-color: whitesmoke;
+    color: darkslategrey;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    text-align: center;
+}
+
+header h1 {
+    font-size: xx-large;
+    color: tomato;
+}
+
+nav {
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 5px solid red;
+}
+
+section p {
+    display: flex;
+    flex-direction: column;
+}
+
+h3 {
+    font-size: x-large;
+    color:saddlebrown;
+    text-align: center;
+}
+
+.dark {
+    background-color: black;
+    color: wheat;
+}
+
+.light {
+    background-color: wheat;
+    color: black;
+}
